@@ -5,5 +5,5 @@ build:
   tools:
     python: "3.12"
   commands:
-    - mkdir -p $READTHEDOCS_OUTPUT/html
-    - cp -r . $READTHEDOCS_OUTPUT/html/
+    - mkdir -p "$READTHEDOCS_OUTPUT/html"
+    - find . -maxdepth 1 -not -name '.' -not -name '..' -not -name '_readthedocs' -exec cp -r {} "$READTHEDOCS_OUTPUT/html/" \;
